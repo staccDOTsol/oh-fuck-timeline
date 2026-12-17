@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # The Slerf Saga
 
 The Slerf Saga unfolded dramatically over the course of a few days in March 2024, capturing the cryptocurrency community's attention with a series of events that could rival any fictional thriller. It started with the creation of a presale for a new digital token, $SLERF, by @slerfsol, which quickly raised $10 million, showcasing the high interest and speculative fervor within the crypto space. The presale success led to the creation of the token and the launch of a website, setting the stage for what many hoped would be the next big thing in the world of decentralized finance (DeFi).
